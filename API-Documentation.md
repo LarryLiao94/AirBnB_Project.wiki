@@ -278,7 +278,7 @@ Returns all the spots owned (created) by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /spots/:userId
+  * URL: /spots/my-spots
   * Body: none
 
 * Successful Response
@@ -318,7 +318,7 @@ Returns the details of a spot specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /spots/:spotId/details
+  * URL: /spots/:spotId
   * Body: none
 
 * Successful Response
@@ -454,7 +454,7 @@ Create and return a new image for a spot specified by id.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: POST
-  * URL: spots/:spotId/details
+  * URL: spots/:spotId/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -820,7 +820,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: /spots/:spotId/reviews/:reviewId
+  * URL: /spots/:spotId/reviews/:reviewId/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -948,7 +948,7 @@ Delete an existing review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /spots/:spotId/reviews/:reviewId
+  * URL: /reviews/:reviewId
   * Body: none
 
 * Successful Response
