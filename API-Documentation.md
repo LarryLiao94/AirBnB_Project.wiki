@@ -1031,7 +1031,7 @@ Return all the bookings for a spot specified by id.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /spots/bookings
+  * URL: /spots/:spotId/trips
   * Body: none
 
 * Successful Response: If you ARE NOT the owner of the spot.
@@ -1099,8 +1099,8 @@ Create and return a new booking from a spot specified by id.
 * Require Authentication: true
 * Require proper authorization: Spot must NOT belong to the current user
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: POST
+  * URL: /spots/:spotId/trips
   * Body:
 
     ```json
@@ -1181,8 +1181,8 @@ Update and return an existing booking.
 * Require Authentication: true
 * Require proper authorization: Booking must belong to the current user
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: PUT
+  * URL: /spots/:spotId/trips/:tripId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1279,8 +1279,8 @@ Delete an existing booking.
 * Require proper authorization: Booking must belong to the current user or the
   Spot must belong to the current user
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: DELETE
+  * URL: /spots/:spotId/trips/:tripId
   * Body: none
 
 * Successful Response
@@ -1331,8 +1331,8 @@ Delete an existing image.
 * Require Authentication: true
 * Require proper authorization: Image must belong to the current user
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: DELETE
+  * URL: /images
   * Body: none
 
 * Successful Response
@@ -1367,8 +1367,8 @@ Return spots filtered by query parameters.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: /spots/filtered
   * Query Parameters
     * page: integer, minimum: 0, maximum: 10, default: 0
     * size: integer, minimum: 0, maximum: 20, default: 20
