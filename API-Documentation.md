@@ -2,8 +2,9 @@
 
 ## Database Schema Design
 
+![bigger](https://user-images.githubusercontent.com/91893259/183262890-9ee41cd8-3396-4232-8f2f-c3089b4a912f.png)
 
-![Untitled](https://user-images.githubusercontent.com/91893259/183262606-bef0ddf2-a033-4f43-a2d5-1ab938ef60ec.png)
+
 
 
 ## API Documentation
