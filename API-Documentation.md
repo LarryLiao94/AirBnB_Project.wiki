@@ -2,7 +2,9 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
+`<insert database schema design her
+[Untitled.pdf](https://github.com/LarryLiao94/AirBnB_Project/files/9275612/Untitled.pdf)
+e>`
 
 ## API Documentation
 
