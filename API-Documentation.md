@@ -281,7 +281,7 @@ Returns all the spots owned (created) by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /spots/my-spots
+  * URL: /api/profile/spots
   * Body: none
 
 * Successful Response
@@ -1103,7 +1103,7 @@ Create and return a new booking from a spot specified by id.
 * Require proper authorization: Spot must NOT belong to the current user
 * Request
   * Method: POST
-  * URL: /spots/:spotId/trips
+  * URL: /api/spots/:spotId/trips
   * Body:
 
     ```json
@@ -1283,7 +1283,7 @@ Delete an existing booking.
   Spot must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/spots/:spotId/trips/:tripId
+  * URL: /api/trips/:tripId
   * Body: none
 
 * Successful Response
