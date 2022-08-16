@@ -2,8 +2,7 @@
 
 ## Database Schema Design
 
-![bigger](https://user-images.githubusercontent.com/91893259/183262890-9ee41cd8-3396-4232-8f2f-c3089b4a912f.png)
-
+![NEW SCHEMA](https://user-images.githubusercontent.com/91893259/184987278-b6b00a95-7c25-4071-b15e-fa3327de2d13.png)
 
 
 
