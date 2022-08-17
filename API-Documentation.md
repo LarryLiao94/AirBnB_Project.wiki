@@ -2,8 +2,7 @@
 
 ## Database Schema Design
 
-![NEW SCHEMA](https://user-images.githubusercontent.com/91893259/184987278-b6b00a95-7c25-4071-b15e-fa3327de2d13.png)
-
+![NEWWWSCHEMAAAA](https://user-images.githubusercontent.com/91893259/185006486-cf0c6360-20d1-40ff-84af-a51d8042243b.png)
 
 
 ## API Documentation
